@@ -53,12 +53,13 @@ I currently work at **SportVot**, developing data pipelines for real-time sports
 **Software Engineering & AI**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-334155?style=flat-square)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-5145A6?style=flat-square)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square)
-![Codex](https://img.shields.io/badge/Codex-171717?style=flat-square)
+![Codex](https://img.shields.io/badge/Codex-3941FF?style=flat-square)
 
 ## Selected Engineering Work
 
