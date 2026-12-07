@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Adam Azizi — Software Engineer</title><desc id="desc">Artificial intelligence, machine learning, data engineering and full-stack development.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0a1421"/><stop offset="1" stop-color="#192746"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#56c9f5"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+ <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#7195c0" stroke-opacity=".075"/></pattern>
+ <clipPath id="clip"><rect width="1200" height="300" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#clip)"><rect width="1200" height="300" fill="url(#bg)"/><rect width="1200" height="300" fill="url(#grid)"/><path d="M0 260 Q180 210 390 250 T800 245 T1200 220 V300 H0Z" fill="#365b92" opacity=".12"/>
+<g font-family="Inter, Segoe UI, Arial, sans-serif">
+<rect x="62" y="48" width="60" height="6" rx="3" fill="url(#accent)"/>
+<text x="60" y="120" fill="#f8fafc" font-size="57" font-weight="800" letter-spacing="1">ADAM AZIZI</text>
+<text x="63" y="155" fill="#d5e2f3" font-size="23" font-weight="700" letter-spacing="2">SOFTWARE ENGINEER</text>
+<text x="63" y="185" fill="#aabbd1" font-size="17" >Building scalable software and intelligent systems.</text>
+<g font-size="11.5" font-weight="700" letter-spacing=".7" text-anchor="middle">
+<rect x="63" y="216" width="112" height="34" rx="17" fill="#103749" stroke="#28566c"/><text x="119" y="237" fill="#8edcff">AI</text>
+<rect x="184" y="216" width="150" height="34" rx="17" fill="#252d4b" stroke="#464c79"/><text x="259" y="237" fill="#c6cfff">MACHINE LEARNING</text>
+<rect x="343" y="216" width="145" height="34" rx="17" fill="#173b3d" stroke="#32615f"/><text x="415.5" y="237" fill="#a0e6d8">DATA ENGINEERING</text>
+<rect x="497" y="216" width="113" height="34" rx="17" fill="#342749" stroke="#624879"/><text x="553.5" y="237" fill="#d9baff">FULL-STACK</text>
+</g>
+<rect x="668" y="37" width="466" height="226" rx="18" fill="#0c1727" stroke="#455779"/>
+<path d="M668 75H1134" stroke="#2b3b53"/><circle cx="690" cy="56" r="4" fill="#f47f87"/><circle cx="704" cy="56" r="4" fill="#f6c46e"/><circle cx="718" cy="56" r="4" fill="#5dd5a6"/>
+<text x="741" y="60" font-size="11" font-weight="700" letter-spacing="1.4" fill="#a9bad0">ENGINEERING SYSTEMS</text>
+<g fill="none" stroke-width="1.6"><path d="M817 116H859Q869 116 869 126V151H881" stroke="#65c9ed"/><path d="M817 198H859Q869 198 869 188V165H881" stroke="#a99df5"/><path d="M921 151H933V126Q933 116 943 116H985" stroke="#78d9c4"/><path d="M921 165H933V188Q933 198 943 198H985" stroke="#c6a4fa"/></g>
+<g font-size="11" font-weight="700" text-anchor="middle">
+<rect x="692" y="91" width="125" height="50" rx="9" fill="#102c40" stroke="#4289ab"/><text x="754.5" y="113" fill="#9be0ff">ARTIFICIAL</text><text x="754.5" y="128" fill="#9be0ff">INTELLIGENCE</text>
+<rect x="692" y="173" width="125" height="50" rx="9" fill="#22283f" stroke="#7779bf"/><text x="754.5" y="195" fill="#c8caff">MACHINE</text><text x="754.5" y="210" fill="#c8caff">LEARNING</text>
+<rect x="985" y="91" width="125" height="50" rx="9" fill="#133332" stroke="#4b9689"/><text x="1047.5" y="113" fill="#a0e6d8">DATA</text><text x="1047.5" y="128" fill="#a0e6d8">ENGINEERING</text>
+<rect x="985" y="173" width="125" height="50" rx="9" fill="#30243f" stroke="#9876bc"/><text x="1047.5" y="195" fill="#dec2ff">FULL-STACK</text><text x="1047.5" y="210" fill="#dec2ff">DEVELOPMENT</text>
+</g>
+<rect x="881" y="137" width="40" height="42" rx="10" fill="#1d2d48" stroke="#8ba4cf"/><g stroke="#e4edff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m895 151-7 7 7 7m12-14 7 7-7 7m-4-16-4 18"/></g>
+<path d="M692 235H1110" stroke="#29394e"/><circle cx="696" cy="248" r="3" fill="#5dd5a6"/><text x="707" y="251" font-size="10" fill="#a9bad0">Design · Build · Automate · Innovate</text>
+</g></g></svg>
