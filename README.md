@@ -35,9 +35,9 @@ I currently work at **SportVot**, developing real-time data pipelines and AI/ML-
 
 **Artificial Intelligence & Machine Learning**
 
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-2563EB?style=flat-square)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-2563EB?style=flat-square)
 ![Scikit-learn](https://img.shields.io/badge/Scikit_learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Spark MLlib](https://img.shields.io/badge/Spark_MLlib-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Spark MLlib](https://img.shields.io/badge/Spark%20MLlib-E25A1C?style=flat-square)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![LLMs](https://img.shields.io/badge/LLMs-412991?style=flat-square)
@@ -84,7 +84,7 @@ I currently work at **SportVot**, developing real-time data pipelines and AI/ML-
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square)
 ![Codex](https://img.shields.io/badge/Codex-3941FF?style=flat-square)
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-6366F1?style=flat-square&logo=githubcopilot&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-6366F1?style=flat-square)
 
 ## Selected Engineering Work
 
